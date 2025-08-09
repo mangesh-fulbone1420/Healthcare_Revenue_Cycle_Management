@@ -1,0 +1,31 @@
+ProviderID,FirstName,LastName,Specialization,DeptID,NPI
+H2-PROV0001,Maureen,Mcdonald,Emergency Medicine,DEPT003,4852603642
+H2-PROV0002,Michelle,Hughes,General Surgery,DEPT020,8295609767
+H2-PROV0003,Amanda,Whitehead,Neurology,DEPT017,2012971885
+H2-PROV0004,Brandy,Hernandez,Cardiology,DEPT010,8182834287
+H2-PROV0005,Janet,Singh,Oncology,DEPT014,5096174837
+H2-PROV0006,Jason,Rodriguez,Radiology,DEPT011,1155469703
+H2-PROV0007,Elizabeth,Carlson,Psychiatry,DEPT009,5164602800
+H2-PROV0008,Mark,Roberts,General Surgery,DEPT006,4078755391
+H2-PROV0009,Whitney,Garcia,Anesthesiology,DEPT002,7386738956
+H2-PROV0010,Michael,Fisher,Orthopedics,DEPT016,2424724203
+H2-PROV0011,Paige,Wade,Radiology,DEPT014,4097924950
+H2-PROV0012,Elizabeth,Mccarty,Oncology,DEPT013,5060137120
+H2-PROV0013,Steven,Burnett,Dermatology,DEPT002,2453471882
+H2-PROV0014,Jason,Beard,Psychiatry,DEPT004,1195125625
+H2-PROV0015,Matthew,Dickerson,Anesthesiology,DEPT001,4829838578
+H2-PROV0016,Briana,Romero,Radiology,DEPT013,4327522406
+H2-PROV0017,Nicholas,Fuller,General Surgery,DEPT019,9702060272
+H2-PROV0018,Makayla,Moore,General Surgery,DEPT011,8041200184
+H2-PROV0019,Brandon,Daniels,Oncology,DEPT013,2087709775
+H2-PROV0020,Brian,Henderson,Emergency Medicine,DEPT014,2908643523
+H2-PROV0021,Alexander,Peters,Radiology,DEPT007,9394992050
+H2-PROV0022,Joe,Johnson,Oncology,DEPT004,8922311789
+H2-PROV0023,Marissa,Contreras,Dermatology,DEPT002,3424479840
+H2-PROV0024,Bradley,Lewis,General Surgery,DEPT008,6245633659
+H2-PROV0025,Denise,Wong,Emergency Medicine,DEPT019,0865561724
+H2-PROV0026,Alisha,Dalton,Oncology,DEPT013,4447912821
+H2-PROV0027,Brandon,Estrada,Neurology,DEPT001,9877455448
+H2-PROV0028,Nicholas,Wright,Orthopedics,DEPT009,8590404138
+H2-PROV0029,Sheila,Hernandez,Oncology,DEPT005,6417746279
+H2-PROV0030,Anthony,Hansen,Anesthesiology,DEPT003,3006936076
